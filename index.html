@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f5f1" />
+  <meta name="description" content="Meet the people behind CarAid." />
+  <title>CarAid — Meet the team</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section class="auth-gate" id="auth-gate" aria-labelledby="auth-gate-title">
+    <div class="auth-gate-intro">
+      <a class="auth-gate-brand" href="#" aria-label="CarAid"><img src="assets/caraid-primary-logo-transparent.png" alt="CarAid" /></a>
+      <div class="auth-gate-copy">
+        <div class="overline"><span class="overline-line"></span> CARAID TEAM DIRECTORY</div>
+        <h1>Better car care<br />starts with <em>good people.</em></h1>
+        <p>Create a team account to add your profile, meet your teammates, and keep your own details up to date.</p>
+        <div class="auth-gate-note"><span>01</span> Your profile is yours to manage <i></i><span>02</span> The admin can support every member</div>
+      </div>
+      <span class="auth-gate-year">CARAID · 2026</span>
+    </div>
+    <div class="auth-gate-card">
+      <span class="form-kicker">YOUR CARAID TEAM ACCOUNT</span>
+      <h2 id="auth-gate-title">Create your account</h2>
+      <p class="auth-gate-description" id="auth-gate-description">Register with your email and a password. No email verification is needed when CarAid’s Supabase email confirmation is turned off.</p>
+      <div class="auth-tabs" role="tablist" aria-label="Account access">
+        <button class="auth-tab active" id="register-tab" type="button" role="tab" aria-selected="true" aria-controls="register-panel">Register</button>
+        <button class="auth-tab" id="login-tab" type="button" role="tab" aria-selected="false" aria-controls="login-panel">Sign in</button>
+      </div>
+      <form class="auth-gate-form" id="register-panel">
+        <label class="form-field"><span>Full name</span><input name="fullName" required maxlength="70" autocomplete="name" placeholder="e.g. Ada Okafor" /></label>
+        <label class="form-field"><span>Email address</span><input name="email" type="email" required autocomplete="email" placeholder="you@example.com" /></label>
+        <label class="form-field"><span>Password</span><input name="password" type="password" required minlength="8" autocomplete="new-password" placeholder="At least 8 characters" /></label>
+        <label class="form-field"><span>Confirm password</span><input name="confirmPassword" type="password" required minlength="8" autocomplete="new-password" placeholder="Type your password again" /></label>
+        <p class="auth-error" id="register-error" role="alert" hidden></p>
+        <button class="save-button auth-submit" type="submit">Create account <span aria-hidden="true">↗</span></button>
+      </form>
+      <form class="auth-gate-form" id="login-panel" hidden>
+        <label class="form-field"><span>Email address</span><input name="email" type="email" required autocomplete="email" placeholder="you@example.com" /></label>
+        <label class="form-field"><span>Password</span><input name="password" type="password" required autocomplete="current-password" placeholder="Your password" /></label>
+        <p class="auth-error" id="login-error" role="alert" hidden></p>
+        <button class="save-button auth-submit" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+        <button class="forgot-password-button" id="request-password-reset" type="button">Forgot your password?</button>
+      </form>
+      <form class="auth-gate-form" id="password-update-panel" hidden>
+        <label class="form-field"><span>New password</span><input name="newPassword" type="password" required minlength="8" autocomplete="new-password" placeholder="At least 8 characters" /></label>
+        <label class="form-field"><span>Confirm new password</span><input name="confirmNewPassword" type="password" required minlength="8" autocomplete="new-password" placeholder="Type it again" /></label>
+        <p class="auth-error" id="password-update-error" role="alert" hidden></p>
+        <button class="save-button auth-submit" type="submit">Save new password <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="auth-gate-status" id="auth-gate-status" role="status" hidden></p>
+      <p class="auth-gate-footnote">You can see the directory after signing in. Members manage their own profiles; the CarAid admin can manage all profiles.</p>
+    </div>
+  </section>
+  <div id="directory-app" hidden>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="CarAid team home"><img src="assets/caraid-primary-logo-transparent.png" alt="CarAid" /><span class="brand-divider"></span><span class="brand-label">TEAM</span></a>
+    <a class="overview-link" href="caraid-overview.html">CarAid Overview <span aria-hidden="true">↗</span></a>
+    <button class="admin-open-button" id="admin-open" type="button" hidden aria-controls="admin-panel" aria-expanded="false">Admin dashboard</button>
+    <button class="header-link account-button" id="auth-button" type="button">Sign out</button>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="overline"><span class="overline-line"></span> THE PEOPLE BEHIND THE WORK</div>
+        <h1>Good work<br />starts with <em>good people.</em></h1>
+        <p class="hero-text">Get to know the people building CarAid — what they do, how to reach them, and the experience they bring to the team.</p>
+        <a class="hero-cta" href="#directory">Explore the team <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="CarAid team overview">
+        <div class="art-blob"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-stamp"><span>BUILT</span><b>TOGETHER</b><span>CARAID · 2026</span></div>
+        <div class="orbit-dot dot-one"></div><div class="orbit-dot dot-two"></div><div class="orbit-dot dot-three"></div>
+        <div class="art-caption"><span class="caption-mark">✳</span><span>One team.<br /><b>Many strengths.</b></span></div>
+        <div class="art-number">01 <span>/ OUR PEOPLE</span></div>
+      </div>
+      <div class="hero-bottom"><span>PEOPLE MAKE THE MISSION</span><span class="hero-bottom-line"></span><span>SCROLL TO MEET EVERYONE ↓</span></div>
+    </section>
+
+    <section class="directory" id="directory">
+      <div class="section-heading">
+        <div><div class="overline"><span class="overline-line"></span> THE CARAID COLLECTIVE</div><h2>Meet the <em>team.</em></h2></div>
+        <button class="add-button" id="open-form"><span class="plus">＋</span> Add your profile</button>
+      </div>
+      <div class="directory-tools">
+        <div class="member-count"><span class="count-dot"></span><strong id="member-count">0</strong> team members</div>
+        <div class="filters">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find a teammate" aria-label="Search team members" /></label>
+          <div class="select-wrap role-select-wrap">
+            <span class="sr-only" id="role-filter-label">Filter by role</span>
+            <select id="role-filter" class="role-filter-native" tabindex="-1" aria-hidden="true"><option value="all">All roles</option></select>
+            <button class="role-filter-toggle" id="role-filter-toggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="role-filter-menu" aria-labelledby="role-filter-label role-filter-value"><span id="role-filter-value">All roles</span><span class="role-filter-chevron" aria-hidden="true">⌄</span></button>
+            <div class="role-filter-menu" id="role-filter-menu" role="listbox" aria-labelledby="role-filter-label" hidden></div>
+          </div>
+        </div>
+      </div>
+      <div class="member-grid" id="member-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state">
+        <div class="empty-illustration"><span class="empty-spark">✳</span><div class="empty-circle"><span>+</span></div><span class="empty-small">CARAID<br />PEOPLE</span></div>
+        <div class="empty-copy"><span class="empty-kicker">A GOOD PLACE TO START</span><h3>Every great team<br />has a <em>first profile.</em></h3><p>Add your details and help everyone get to know the people behind CarAid.</p><button class="text-cta" id="empty-add">Create the first profile <span aria-hidden="true">↗</span></button></div>
+      </div>
+      <div class="no-results" id="no-results" hidden>No teammates match that search yet. Try another name or role.</div>
+    </section>
+    <section class="admin-panel" id="admin-panel" hidden aria-labelledby="admin-title">
+      <div class="admin-panel-heading">
+        <div><div class="overline"><span class="overline-line"></span> PRIVATE ADMIN AREA</div><h2 id="admin-title">Team <em>control panel.</em></h2><p>Review every member profile and update or remove information when needed.</p></div>
+        <div class="admin-total"><strong id="admin-profile-count">0</strong><span>profiles</span></div>
+      </div>
+      <div class="admin-panel-tools"><label class="search-box"><span aria-hidden="true">⌕</span><input id="admin-search" type="search" placeholder="Search members" aria-label="Search profiles in admin dashboard" /></label><span class="admin-panel-hint">Only you can see these controls.</span></div>
+      <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Team member</th><th>Role</th><th>Contact details</th><th>Actions</th></tr></thead><tbody id="admin-member-list"></tbody></table></div>
+      <p class="admin-empty" id="admin-empty" hidden>No profiles match your search.</p>
+    </section>
+    <section class="about-section" aria-label="Team roles">
+      <div class="roles-section">
+        <div class="roles-title"><div><div class="overline"><span class="overline-line"></span> THE PEOPLE BEHIND THE WORK</div><h3>Team roles and <em>responsibilities.</em></h3></div><p>See how each role contributes to building and supporting CarAid.</p></div>
+        <div class="role-carousel" id="role-carousel" aria-label="CarAid team roles carousel">
+          <div class="role-carousel-stage" id="role-carousel-stage" tabindex="0" aria-label="Team role cards. Use the left and right arrow keys to browse."></div>
+          <div class="role-carousel-controls">
+            <button class="role-carousel-arrow" id="role-previous" type="button" aria-label="Previous team role">←</button>
+            <div class="role-carousel-dots" id="role-carousel-dots" aria-label="Choose a team role"></div>
+            <button class="role-carousel-arrow" id="role-next" type="button" aria-label="Next team role">→</button>
+          </div>
+          <p class="role-carousel-hint">Swipe or drag to explore the roles</p>
+        </div>
+      </div>
+    </section>
+    <section class="join-band"><span class="join-icon">✳</span><p>Every role matters.<br /><b>Every person makes CarAid.</b></p><a href="#directory" id="join-link">Add your profile <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="#top">CarAid<span>®</span></a><span class="footer-note">Built by people, for people.</span><span class="footer-year">CarAid ©2026</span></footer>
+
+  <dialog class="profile-dialog" id="profile-dialog" aria-labelledby="form-title">
+    <div class="dialog-top"><div><span class="form-kicker">ADD YOURSELF TO THE TEAM</span><h2 id="form-title">Your CarAid profile</h2></div><button class="close-button" id="close-form" type="button" aria-label="Close form">×</button></div>
+    <form id="profile-form">
+      <div class="photo-row"><label class="photo-upload" for="photo-input"><input id="photo-input" type="file" accept="image/*" /><span class="photo-preview" id="photo-preview"><span>＋</span></span><span class="upload-text"><b>Add a profile photo</b><small>Square image works best · up to 5 MB</small></span><span class="upload-action">UPLOAD</span></label></div>
+      <div class="form-grid">
+        <label class="form-field full"><span>Full name <i>*</i></span><input name="name" required maxlength="70" placeholder="e.g. Ada Okafor" autocomplete="name" /></label>
+        <label class="form-field"><span>Your role <i>*</i></span><select name="role" id="role-select" required><option value="" disabled selected>Select a role</option></select></label>
+        <label class="form-field"><span>Or add your own role</span><input name="customRole" id="custom-role" maxlength="60" placeholder="Type a role" /></label>
+        <label class="form-field"><span>Phone number</span><input name="phone" type="tel" autocomplete="tel" placeholder="+234 801 234 5678" /></label>
+        <label class="form-field"><span>Email address</span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" /></label>
+        <label class="form-field full"><span>Social, website or portfolio link</span><input name="link" type="url" placeholder="https://" /></label>
+        <label class="form-field full"><span>A little about you <i>*</i></span><textarea name="bio" required maxlength="300" rows="4" placeholder="Share what you do, what you bring to CarAid, and a little about your professional experience…"></textarea><small class="char-count"><span id="bio-count">0</span>/300</small></label>
+      </div>
+      <p class="form-error" id="form-error" role="alert" hidden></p>
+      <div class="form-actions"><button class="delete-profile-button" id="delete-profile" type="button" hidden>Delete profile</button><button class="cancel-button" id="cancel-form" type="button">Cancel</button><button class="save-button" type="submit">Save my profile <span aria-hidden="true">↗</span></button></div>
+      <p class="storage-note">Your profile is shared with the CarAid team directory.</p>
+    </form>
+  </dialog>
+  <div class="setup-banner" id="setup-banner" hidden>This directory needs its shared database connected before profiles can load. See <a href="README.md">the setup guide</a>.</div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
