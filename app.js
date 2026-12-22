@@ -1,15 +1,14 @@
 (() => {
   const teamRoles = [
-    { role: 'Founder and CEO', responsibility: 'Sets the vision and product direction; leads partnerships and fundraising.' },
-    { role: 'Co-developer / CTO', responsibility: 'Builds and maintains the CarAid app and digital platform.' },
-    { role: 'Operations and Lead Supervisor', responsibility: 'Vets and onboards mechanics; oversees field service quality.' },
-    { role: 'Marketing and Content Lead', responsibility: 'Grows driver acquisition; leads TikTok and YouTube content and campaigns.' },
-    { role: 'Brand Identity Designer', responsibility: 'Maintains the logo, colors, typography, and brand guide.' },
-    { role: 'Mentor / Advisor', responsibility: 'Provides monthly progress reviews, guidance, and introductions.' },
-    { role: 'Legal Counsel', responsibility: 'Supports CAC registration, agreements, intellectual property, and data protection.' },
-    { role: 'Accountant', responsibility: 'Maintains bookkeeping, tax records, and financial reporting.' },
-    { role: 'Customer Support Lead', responsibility: 'Supports drivers and mechanics and helps resolve disputes.' }
+    { role: 'Founder and CTO', responsibility: 'Lead CarAid’s strategy, define the product and build a functional MVP based on real customer feedback.' },
+    { role: 'Full-Stack Developer', responsibility: 'Builds and maintains the CarAid app and digital platform.' },
+    { role: 'Operations Lead', responsibility: 'Prepare CarAid’s service operations, develop useful content and coordinate practical testing of the mechanic and customer experience.' },
+    { role: 'Advertisement', responsibility: 'Prepare advertising copy and promotional materials and update promotional messages as research findings change.' },
+    { role: 'Marketing Lead', responsibility: 'Validate market demand, understand potential customers and build an interested audience before launching CarAid.' },
+    { role: 'Finance / Accountant', responsibility: 'Keep CarAid’s finances organized, manage the MVP budget and help the founders understand the financial requirements for launch.' },
+    { role: 'Legal Counsel and Advisor', responsibility: 'Help CarAid establish appropriate legal foundations, manage contractual risks. Supports CAC registration, agreements, intellectual property, and data protection.' },
   ];
+
   const roleOptions = [...teamRoles.map(item => item.role), 'Other'];
   const config = window.CARAID_SUPABASE_CONFIG || {};
   const connected = config.url && config.anonKey && !config.url.startsWith('YOUR_') && !config.anonKey.startsWith('YOUR_');
